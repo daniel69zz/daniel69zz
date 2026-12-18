@@ -16,8 +16,9 @@
 Systems Engineering student at **Universidad Católica Boliviana San Pablo** (also studying Computer Science at **UMSA**), based in La Paz, Bolivia.
 I build backend systems, databases and AI-powered solutions, and I like taking projects from a hackathon prototype to a real implementation.
 
+- 🚀 **Co-Founder & CTO of [WorkVille](https://myworkville.com)**, a startup funded by the **Stellar Community Fund**
 - 🥇 **1st place overall** at InnovaHack 2026 (CAINCO) with team NexoLab, now implementing our AI assistant for **Hipermaxi**
-- 🌟 **Stellar Elite winner** with WorkVille, selected among the top 50 developers in Bolivia
+- 🌟 **Stellar Elite winner** with WorkVille and 🥇 **1st place** at Ideatón Stellar Bolivia 2026 with TilcaGo
 - ☁️ AWS Certified Cloud Practitioner
 - 🗣️ Spanish (native) · English (intermediate)
 
@@ -29,7 +30,7 @@ I build backend systems, databases and AI-powered solutions, and I like taking p
 
 <a href="https://www.linkedin.com/in/luis-daniel-rojas-caceres-132897274/"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" alt="LinkedIn" title="LinkedIn"/></a>
 <a href="mailto:luisdanielrojascaceres@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" alt="Email" title="Email: luisdanielrojascaceres@gmail.com"/></a>
-<a href="https://daniel69zz-dev.bell7738.com/"><img src="https://go-skill-icons.vercel.app/api/icons?i=chrome&theme=dark" alt="Portfolio" title="Portfolio"/></a>
+<a href="https://daniel69zz-dev.bell7738.com/"><img width="48" src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@main/assets/chrome-dark.svg" alt="Portfolio" title="Portfolio"/></a>
 
 🟢 **Open to work** — backend & AI roles, internships and freelance projects.  
 💬 Also happy to join **hackathon teams**. Feel free to reach out!
@@ -40,8 +41,10 @@ I build backend systems, databases and AI-powered solutions, and I like taking p
 
 ## Achievements
 
+- 💰 **Stellar Community Fund** — WorkVille received funding through an SCF Instaward.
 - 🥇 **InnovaHack 2026 (CAINCO)** — 1st place overall and 1st place in the Business Challenge with team NexoLab. Hipermaxi then contacted us to implement the solution officially.
 - 🌟 **Stellar Elite** — Winner with WorkVille, selected among the top 50 developers in Bolivia.
+- 🥇 **Ideatón Stellar Bolivia 2026** — 1st place in the Payments & Remittances track with TilcaGo.
 - 🥈 **IPAS Bolivia Hackathon 2025** — 2nd place with an evidence management and legal assistance app, later requested by IPAS Bolivia for development under contract.
 - 🥉 **Buildathon, Avalanche challenge** — 3rd place with SeedFi.
 - 🥈 **FUNTEC – UCB** — 2nd place at the university technology fair.
@@ -49,6 +52,9 @@ I build backend systems, databases and AI-powered solutions, and I like taking p
 ---
 
 ## Experience
+
+**Co-Founder & CTO — [WorkVille](https://myworkville.com)** · _2026 – Present_
+Startup funded by the Stellar Community Fund (Instaward) after winning Stellar Elite. I lead the architecture and development of the product: frontend, backend and Soroban escrow contracts for USDC payments, and I set the technical roadmap.
 
 **AI Development & Implementation — Hipermaxi** · _Team NexoLab · 2026 – Present_
 Building an AI assistant embedded in Hipermaxi's supplier portal, with chat and voice interaction, contextual guidance and process automation. It started as our winning InnovaHack 2026 project and is now being officially implemented.
@@ -64,7 +70,8 @@ Web and AI solution for evidence management and legal assistance in incident cas
 
 | Project                                                                                     | Description                                                                                                                                                                                                            | Stack                             |
 | ------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------- |
-| **[WorkVille](https://myworkville.com)** · [repo](https://github.com/ozioziel/Cryptoville)  | Freelance marketplace as an interactive 2D village. USDC payments through Soroban escrow contracts (direct, guaranteed and 2–5 milestone payments), arbitrated disputes, KYC and reputation. **Stellar Elite winner.** | Stellar, Soroban, TypeScript      |
+| **[WorkVille](https://myworkville.com)** · [repo](https://github.com/ozioziel/Cryptoville)  | Freelance marketplace as an interactive 2D village. USDC payments through Soroban escrow contracts (direct, guaranteed and 2–5 milestone payments), arbitrated disputes, KYC and reputation. **Stellar Elite winner, funded by the Stellar Community Fund.** | Stellar, Soroban, TypeScript      |
+| **[TilcaGo](https://github.com/ozioziel/Tilca-Go-)** | Tourists holding USDC on Stellar withdraw Bolivian cash at partner cashiers. Payments are held in a Soroban escrow until delivery is confirmed (QR/PIN code, refunds, arbitrated disputes, sponsored fees). **1st place, Ideatón Stellar Bolivia 2026.** | Soroban (Rust), Fastify, PostgreSQL, React |
 | **Hipermaxi AI Assistant** · _private_                                                      | Embeddable chat and voice assistant for Hipermaxi's supplier portal. **1st place InnovaHack 2026**, currently in production rollout.                                                                                   | AI, RAG, APIs, Web                |
 | **[MAPIA](https://github.com/daniel69zz/mapia_backend)**                                    | Smart incident map: community reports with geolocation and reliability mechanisms to help people avoid problem areas.                                                                                                  | React, NestJS, TypeScript         |
 | **UCB Sports Hub** · _private_                                                              | Sports management system for UCB's Sports Department: users, roles, teams, tournaments, bookings and reports. I designed the unified relational database used by all microservices.                                    | NestJS, React, PostgreSQL, Docker |
@@ -119,13 +126,13 @@ Web and AI solution for evidence management and legal assistance in incident cas
   </tr>
   <tr>
     <td align="right"><b>Databases</b></td>
-    <td><img height="36" src="https://go-skill-icons.vercel.app/api/icons?i=postgres&theme=dark" alt="PostgreSQL" title="PostgreSQL"/>
-      <img height="36" src="https://go-skill-icons.vercel.app/api/icons?i=mysql&theme=dark" alt="MySQL" title="MySQL"/>
-      <img height="36" src="https://go-skill-icons.vercel.app/api/icons?i=sqlserver&theme=dark" alt="SQL Server" title="SQL Server"/>
-      <img height="36" src="https://go-skill-icons.vercel.app/api/icons?i=mariadb&theme=dark" alt="MariaDB" title="MariaDB"/>
-      <img height="36" src="https://go-skill-icons.vercel.app/api/icons?i=supabase&theme=dark" alt="Supabase" title="Supabase"/>
-      <img height="36" src="https://go-skill-icons.vercel.app/api/icons?i=mongodb&theme=dark" alt="MongoDB" title="MongoDB"/>
-      <img height="36" src="https://go-skill-icons.vercel.app/api/icons?i=dynamodb&theme=dark" alt="DynamoDB" title="DynamoDB"/></td>
+    <td><img height="36" src="https://skillicons.dev/icons?i=postgres&theme=dark" alt="PostgreSQL" title="PostgreSQL"/>
+      <img height="36" src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="MySQL" title="MySQL"/>
+      <img height="36" src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@main/assets/sqlserver-dark.svg" alt="SQL Server" title="SQL Server"/>
+      <img height="36" src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@main/assets/mariadb-dark.svg" alt="MariaDB" title="MariaDB"/>
+      <img height="36" src="https://skillicons.dev/icons?i=supabase&theme=dark" alt="Supabase" title="Supabase"/>
+      <img height="36" src="https://skillicons.dev/icons?i=mongodb&theme=dark" alt="MongoDB" title="MongoDB"/>
+      <img height="36" src="https://skillicons.dev/icons?i=dynamodb&theme=dark" alt="DynamoDB" title="DynamoDB"/></td>
   </tr>
   <tr>
     <td align="right"><b>AI & ML</b></td>
@@ -142,16 +149,16 @@ Web and AI solution for evidence management and legal assistance in incident cas
   </tr>
   <tr>
     <td align="right"><b>Cloud & DevOps</b></td>
-    <td><img height="36" src="https://go-skill-icons.vercel.app/api/icons?i=aws&theme=dark" alt="AWS" title="AWS"/>
-      <img height="36" src="https://go-skill-icons.vercel.app/api/icons?i=oracle&theme=dark" alt="Oracle Cloud" title="Oracle Cloud"/>
-      <img height="36" src="https://go-skill-icons.vercel.app/api/icons?i=docker&theme=dark" alt="Docker" title="Docker"/>
-      <img height="36" src="https://go-skill-icons.vercel.app/api/icons?i=kubernetes&theme=dark" alt="Kubernetes" title="Kubernetes"/>
-      <img height="36" src="https://go-skill-icons.vercel.app/api/icons?i=linux&theme=dark" alt="Linux" title="Linux"/>
-      <img height="36" src="https://go-skill-icons.vercel.app/api/icons?i=githubactions&theme=dark" alt="GitHub Actions" title="GitHub Actions"/>
-      <img height="36" src="https://go-skill-icons.vercel.app/api/icons?i=jenkins&theme=dark" alt="Jenkins" title="Jenkins"/>
-      <img height="36" src="https://go-skill-icons.vercel.app/api/icons?i=vercel&theme=dark" alt="Vercel" title="Vercel"/>
-      <img height="36" src="https://go-skill-icons.vercel.app/api/icons?i=netlify&theme=dark" alt="Netlify" title="Netlify"/>
-      <img height="36" src="https://go-skill-icons.vercel.app/api/icons?i=render&theme=dark" alt="Render" title="Render"/></td>
+    <td><img height="36" src="https://skillicons.dev/icons?i=aws&theme=dark" alt="AWS" title="AWS"/>
+      <img height="36" src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@main/assets/oracle-dark.svg" alt="Oracle Cloud" title="Oracle Cloud"/>
+      <img height="36" src="https://skillicons.dev/icons?i=docker&theme=dark" alt="Docker" title="Docker"/>
+      <img height="36" src="https://skillicons.dev/icons?i=kubernetes&theme=dark" alt="Kubernetes" title="Kubernetes"/>
+      <img height="36" src="https://skillicons.dev/icons?i=linux&theme=dark" alt="Linux" title="Linux"/>
+      <img height="36" src="https://skillicons.dev/icons?i=githubactions&theme=dark" alt="GitHub Actions" title="GitHub Actions"/>
+      <img height="36" src="https://skillicons.dev/icons?i=jenkins&theme=dark" alt="Jenkins" title="Jenkins"/>
+      <img height="36" src="https://skillicons.dev/icons?i=vercel&theme=dark" alt="Vercel" title="Vercel"/>
+      <img height="36" src="https://skillicons.dev/icons?i=netlify&theme=dark" alt="Netlify" title="Netlify"/>
+      <img height="36" src="https://cdn.jsdelivr.net/gh/LelouchFR/skill-icons@main/assets/render-dark.svg" alt="Render" title="Render"/></td>
   </tr>
   <tr>
     <td align="right"><b>Tools</b></td>

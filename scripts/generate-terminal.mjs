@@ -21,13 +21,13 @@ const OUT = resolve(dirname(fileURLToPath(import.meta.url)), '..', 'assets', 'te
 const STATIC_INFO = {
   name: 'Luis Daniel Rojas Caceres',
   kernel: 'Systems Engineering Student',
-  role: 'Backend Developer',
+  role: 'Co-Founder & CTO @ WorkVille',
   shell: 'zsh',
   languages: 'TypeScript, JavaScript, Python, C++, SQL',
   frameworks: 'NestJS, Node.js, React, Spring Boot',
   databases: 'PostgreSQL, MySQL, SQL Server',
   cloud: 'AWS, Oracle Cloud, Docker, Stellar',
-  awards: '1st InnovaHack 2026, Stellar Elite',
+  awards: '1st InnovaHack 2026, Stellar Elite, SCF',
   certs: 'AWS Cloud Practitioner, Cisco',
 };
 
